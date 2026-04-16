@@ -1,0 +1,1 @@
+Import representerar den totala elenergin för året som **inte** kan tillhandahållas av systemet.

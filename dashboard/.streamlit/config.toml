@@ -1,0 +1,13 @@
+[theme]
+primaryColor="#0068C9"
+backgroundColor="#FFFFFF"
+secondaryBackgroundColor="#D4DADC"
+textColor="#000000"
+font="sans serif"
+
+[client]
+showSidebarNavigation = true
+showErrorDetails = true
+
+[logger]
+level = "debug"
